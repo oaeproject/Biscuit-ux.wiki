@@ -12,8 +12,13 @@ As the search is a prominent feature in past and newer versions of the OAE, we l
 
 At first, the search bar is under the nav, where it's displayed in full. When scrolling down, the bar is hidden and the icon appears next to the avatar on the nav where it expands after being clicked.
 
+### 1.2. Avatar
+The avatar has a simplified function on the mobile version of the OAE. While it contains a list of items on desktop (logout, enable dark/light mode, settings), these were instead integrated in the drawer menu, instead allowing for a more focused use of the avatar in the context of alerting the user of notifications. 
+
 ![navigation-0315](https://user-images.githubusercontent.com/9168624/78163378-39857d00-7440-11ea-9603-ae6f73dcd6ce.png)
 
+
+### 1.3. Drawer Menu
 
 
 ![14-01](https://user-images.githubusercontent.com/9168624/78163041-ad735580-743f-11ea-816f-515764b85641.png)
