@@ -4,7 +4,7 @@ Biscuit-ux is an experimental frontend for Apereo's Open Academic Environment. T
 
 The OAE redesign follows [Material Design guidelines](https://material.io/design) from Google, which allows us to implement a functional and unified visual language system, consistent with the structure of [Web Components](https://developer.mozilla.org/en-US/docs/Web/Web_Components). One of our priorities is to make sure the redesign complies with [Accessibility Guidelines](https://material.io/design/usability/accessibility.html#understanding-accessibility) in order to enhance usability for all users. 
 
-* Graphical Assets
+* [Graphical Assets](https://github.com/oaeproject/Biscuit-ux/wiki/Graphical-Assets)
 * Redesign
    * Screens
      * Desktop 
