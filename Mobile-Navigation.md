@@ -14,6 +14,8 @@ At first, the search bar is under the nav, where it's displayed in full. When sc
 
 ![16-10](https://user-images.githubusercontent.com/9168624/78198945-26939c80-7482-11ea-89cc-3567f6257954.png)
 
+[1] Sequence demonstrating the behaviour of the search bar works after scrolling (the field is hidden on the app and appears on the top nav, where it can be expanded).
+
 ### 1.2. Avatar
 The avatar has a simplified function on the mobile version of the OAE. While it contains a list of items on desktop (logout, enable dark/light mode, settings), these were instead integrated in the drawer menu, instead allowing for a more focused use by alerting the user of new notifications.
 
@@ -29,3 +31,5 @@ The drawer menu has two levels of navigation hierarchy. While the first would be
 As such, the user can be notified of any updates both by either opening the drawer menu or browsing the app normally.
 
 ![14-01](https://user-images.githubusercontent.com/9168624/78163041-ad735580-743f-11ea-816f-515764b85641.png)
+
+[2] Dashboard prototype with a drawer menu that slides in from the left as an overlay. To open the menu, the user must click the menu icon button (hamburger).
