@@ -12,11 +12,10 @@ As the search is a prominent feature in past and newer versions of the OAE, we l
 
 At first, the search bar is under the nav, where it's displayed in full. When scrolling down, the bar is hidden and the icon appears next to the avatar on the nav, where it expands after being clicked.
 
+![16-10](https://user-images.githubusercontent.com/9168624/78198945-26939c80-7482-11ea-89cc-3567f6257954.png)
+
 ### 1.2. Avatar
 The avatar has a simplified function on the mobile version of the OAE. While it contains a list of items on desktop (logout, enable dark/light mode, settings), these were instead integrated in the drawer menu, instead allowing for a more focused use by alerting the user of new notifications.
-
-![navigation-0315](https://user-images.githubusercontent.com/9168624/78163378-39857d00-7440-11ea-9603-ae6f73dcd6ce.png)
-
 
 ### 1.3. Drawer Menu
 Clicking the hamburger icon opens a drawer menu that slides from the left side of the screen, as the menu is only visible after interacting with the triggering icon. We concluded his would be the most suitable approach for small devices, as it keeps the various features and functions available in the desktop version organized in an intuitive way that allows the user to quickly navigate between unrelated destinations.  
@@ -27,6 +26,6 @@ Included at the top of the menu, the context change dropdown has the same functi
 ### 1.5. Shortcuts
 The drawer menu has two levels of navigation hierarchy. While the first would be used to switch between pages, the second is a list of the latest groups that have been updated with new content. The end of the highlighted section displays the number of notifications missed. 
 
-As such, the user can be notified of any updates both by opening the drawer menu and browsing the app normally.
+As such, the user can be notified of any updates both by either opening the drawer menu or browsing the app normally.
 
 ![14-01](https://user-images.githubusercontent.com/9168624/78163041-ad735580-743f-11ea-816f-515764b85641.png)
