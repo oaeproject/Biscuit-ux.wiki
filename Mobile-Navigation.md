@@ -19,11 +19,14 @@ The avatar has a simplified function on the mobile version of the OAE. While it 
 
 
 ### 1.3. Drawer Menu
+Clicking the hamburger icon opens a drawer menu that slides from the left side of the screen, as the menu is only visible after interacting with the triggering icon. We concluded his would be the most suitable approach for small devices, as it keeps the various features and functions available in the desktop version organized in an intuitive way that allows the user to quickly navigate between unrelated destinations.  
+
 ### 1.4. Context Change
-### 1.5. Page Navigation
-### 1.6. Shortcuts
+Included at the top of the menu, the context change dropdown has the same function as the one present in the desktop version. The context dropdown should be used when the goal is to switch between groups or access the user area. 
 
+### 1.5. Shortcuts
+The drawer menu has two levels of navigation hierarchy. While the first would be used to switch between pages, the second is a list of the latest groups that have been updated with new content. The end of the highlighted section displays the number of notifications missed. 
 
-
+As such, the user can be notified of any updates both by opening the drawer menu and browsing the app normally.
 
 ![14-01](https://user-images.githubusercontent.com/9168624/78163041-ad735580-743f-11ea-816f-515764b85641.png)
