@@ -12,7 +12,7 @@ As the search is a prominent feature in past and newer versions of the OAE, we l
 
 At first, the search bar is under the nav, where it's displayed in full. When scrolling down, the bar is hidden and the icon appears next to the avatar on the nav, where it expands after being clicked.
 
-![16-10](https://user-images.githubusercontent.com/9168624/78198945-26939c80-7482-11ea-89cc-3567f6257954.png)
+![nav-github-01](https://user-images.githubusercontent.com/9168624/78689730-91aff980-78ee-11ea-8884-45266c643e2e.png)
 
 [1] Sequence demonstrating the behaviour of the search bar works after scrolling (the field is hidden on the app and appears on the top nav, where it can be expanded).
 
