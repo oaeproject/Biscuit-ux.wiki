@@ -15,3 +15,4 @@ The OAE redesign follows [Material Design guidelines](https://material.io/design
         * Groups
      * Mobile
         * [Navigation](https://github.com/oaeproject/Biscuit-ux/wiki/Mobile-Navigation)
+        * [Homepage](https://github.com/oaeproject/Biscuit-ux/wiki/Mobile-Homepage)
