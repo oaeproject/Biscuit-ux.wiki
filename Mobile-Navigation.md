@@ -30,6 +30,6 @@ The drawer menu has two levels of navigation hierarchy. While the first would be
 
 As such, the user can be notified of any updates both by either opening the drawer menu or browsing the app normally.
 
-![14-01](https://user-images.githubusercontent.com/9168624/78163041-ad735580-743f-11ea-816f-515764b85641.png)
+![mobile-v3-all-01](https://user-images.githubusercontent.com/9168624/81245947-3b79c780-900e-11ea-8714-2a8e5a8526bc.png)
 
 [2] Dashboard prototype with a drawer menu that slides in from the left as an overlay. To open the menu, the user must click the menu icon button (hamburger).
