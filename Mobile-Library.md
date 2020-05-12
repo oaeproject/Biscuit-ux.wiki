@@ -1,5 +1,5 @@
 ## Library 
-The OAE library is the section of the interface where all uploaded files are displayed for browsing. With our recent redesign, we adopted a strategy that takes advantage of the browsing patterns on desktop and mobile operating systems to create a UI that feels familiar when switching platforms. By fostering this type of focus, the user doesn’t need to learn how to manage a new interface and the visual consistency further promotes common ground for teams and single users. 
+The OAE library is the section of the interface that displays all uploaded files. With our recent redesign, we adopted a strategy that takes advantage of the browsing patterns on desktop and mobile operating systems to create a UI that feels familiar when switching platforms. By fostering this type of focus, the user doesn’t need to learn how to manage a new interface and the visual consistency further promotes common ground for teams and single users. 
 
 The library can be accessed through two distinct levels of context, with different levels of permission.
 
