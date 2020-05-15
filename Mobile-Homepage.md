@@ -34,3 +34,11 @@ These different homepage examples are a series of colour tests that will help us
 ![homepage-v2-colours-test-05](https://user-images.githubusercontent.com/9168624/79701007-9cc13d00-8291-11ea-9dc0-889e876fa9a9.png)
 
 ![homepage-v2-colours-test-06](https://user-images.githubusercontent.com/9168624/79701010-9f239700-8291-11ea-873e-7042052c4fb7.png)
+
+### 1.4. University logos and background
+
+Using the example of the British Columbia university, we created a mockup interface for an OAE tenant. 
+
+The tenant can customize the interface by adding a second logo and an image for the institution's page.  
+
+![homepage-v2-08](https://user-images.githubusercontent.com/9168624/82064954-56f76900-96c5-11ea-9465-a655809d39cd.png)
