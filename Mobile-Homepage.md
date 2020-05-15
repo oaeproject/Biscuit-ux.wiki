@@ -41,4 +41,4 @@ Using the example of the British Columbia university, we created a mockup interf
 
 The tenant can customize the interface by adding a second logo and an image for the institution's page.  
 
-<img src="https://user-images.githubusercontent.com/9168624/82064954-56f76900-96c5-11ea-9465-a655809d39cd.png" width="50%" height="50%">
+<img src="https://user-images.githubusercontent.com/9168624/82064954-56f76900-96c5-11ea-9465-a655809d39cd.png" width="60%" height="60%">
