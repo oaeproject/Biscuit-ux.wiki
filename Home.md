@@ -9,9 +9,9 @@ The OAE redesign follows [Material Design guidelines](https://material.io/design
    * Screens
      * Desktop 
         * Navigation
-        * Homepage
-        * Dashboard
-        * Library
+        * [Homepage](https://github.com/oaeproject/Biscuit-ux/wiki/Desktop-Homepage)
+        * [Dashboard](https://github.com/oaeproject/Biscuit-ux/wiki/Desktop-Dashboard)
+        * [Library](https://github.com/oaeproject/Biscuit-ux/wiki/Desktop-Library)
         * Groups
      * Mobile
         * [Navigation](https://github.com/oaeproject/Biscuit-ux/wiki/Mobile-Navigation)
