@@ -10,6 +10,7 @@ The OAE redesign follows [Material Design guidelines](https://material.io/design
      * Desktop 
         * Navigation
         * [Homepage](https://github.com/oaeproject/Biscuit-ux/wiki/Desktop-Homepage)
+        * [Notifications](https://github.com/oaeproject/Biscuit-ux/wiki/Desktop-Notifications)
         * [Dashboard](https://github.com/oaeproject/Biscuit-ux/wiki/Desktop-Dashboard)
         * [Library](https://github.com/oaeproject/Biscuit-ux/wiki/Desktop-Library)
         * Groups
