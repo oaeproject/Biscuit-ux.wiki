@@ -6,7 +6,7 @@
 ### 1.2 Homepage Interface v2
 ![home-v3](https://user-images.githubusercontent.com/9168624/98226199-9c4a7400-1f4d-11eb-96b1-631855a1e592.jpg)
 
-### 1.3 Dashboard v2
+### 1.3 Navigation v2
 ![nav-1](https://user-images.githubusercontent.com/9168624/98226186-994f8380-1f4d-11eb-961d-9748049fcc96.jpg)
 
 ### 1.4 Dashboard v2
